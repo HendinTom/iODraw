@@ -1,0 +1,18 @@
+{
+  "name": "iodraw",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "esbuild": "^0.19.0",
+    "obsidian": "latest",
+    "tslib": "2.6.0",
+    "typescript": "^5.0.0"
+  }
+}

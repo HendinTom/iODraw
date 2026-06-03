@@ -1,0 +1,9 @@
+{
+  "id": "iodraw",
+  "name": "iODraw",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Draw on your iPad with Apple Pencil and embed the result directly into your Obsidian notes",
+  "author": "HeninTomV.H",
+  "isDesktopOnly": true
+}

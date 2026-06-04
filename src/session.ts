@@ -1,7 +1,9 @@
+/** Builds the canonical filename for a received drawing. */
 export function generateDrawingFilename(timestamp: number): string {
-	throw new Error("not implemented");
+	return `drawing-${timestamp}.png`;
 }
 
+/** Wraps a filename in Obsidian's wikilink embed syntax. */
 export function buildEmbedMarkdown(filename: string): string {
-	throw new Error("not implemented");
+	return `![[${filename}]]`;
 }

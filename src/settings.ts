@@ -1,3 +1,5 @@
+import { randomUUID } from "crypto";
+
 export type BgRemovalMethod = "imageMagick" | "python" | "none";
 
 export interface IODrawSettings {
@@ -15,6 +17,7 @@ export const DEFAULT_SETTINGS: Omit<IODrawSettings, "token"> = {
 	bgRemovalMethod: "imageMagick",
 };
 
+/** Generates a fresh UUID to use as the shared server token. */
 export function generateToken(): string {
-	throw new Error("not implemented");
+	return randomUUID();
 }
